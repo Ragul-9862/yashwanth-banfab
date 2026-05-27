@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+
+<title>Banfab </title>
+
+<!-- GOOGLE FONT -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#17ac00;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow-x:hidden;
+    padding:20px;
+}
+
+.mobile-card{
+    width:100%;
+    max-width:390px;
+    background:
+    linear-gradient(rgba(0,0,0,0.20),rgba(0,0,0,0.20)),
+    url('your-bg-image.png');
+    background-size:cover;
+    background-position:center;
+    border-radius:28px;
+    padding:28px 22px;
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 15px 50px rgba(0,0,0,0.12);
+}
+
+.mobile-card::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+    180deg,
+    rgba(255,255,255,0.06),
+    rgba(255,255,255,0)
+    );
+    pointer-events:none;
+}
+
+/* PROFILE */
+
+.profile{
+    text-align:center;
+    margin-bottom:28px;
+}
+
+.profile-img{
+    
+
+    margin-bottom:14px;
+}
+
+.name{
+    color:#fff;
+    font-weight:600;
+    line-height:1.2;
+}
+
+.role{
+    color:rgba(255,255,255,0.88);
+    font-size:14px;
+    letter-spacing:1px;
+    margin-top:5px;
+}
+
+/* LINKS */
+
+.links{
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+}
+
+.link-btn{
+    width:100%;
+    display:flex;
+    align-items:center;
+    gap:16px;
+    padding:18px;
+    border-radius:20px;
+    text-decoration:none;
+    background:1px solid rgb(255 255 255 / 70%);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.15);
+    transition:0.35s ease;
+}
+
+.link-btn:hover{
+    transform:translateY(-4px);
+    background:rgba(255,255,255,0.2);
+}
+
+.icon{
+    width:52px;
+    height:52px;
+    border-radius:50%;
+    background:rgba(255,255,255,0.18);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+}
+
+.icon i{
+    color:#fff;
+    font-size:22px;
+}
+
+.link-content{
+    color:#fff;
+}
+
+.link-title{
+    font-size:17px;
+    font-weight:600;
+}
+
+.link-sub{
+    font-size:13px;
+    opacity:0.78;
+    margin-top:2px;
+}
+
+/* FOOTER */
+
+.footer{
+    text-align:center;
+    color:rgba(255,255,255,0.75);
+    font-size:12px;
+    margin-top:26px;
+}
+
+/* MOBILE */
+
+@media(max-width:480px){
+
+    body{
+        padding:14px;
+    }
+
+    .mobile-card{
+        border-radius:24px;
+        padding:24px 18px;
+    }
+
+    .name{
+        font-size:24px;
+    }
+
+    .link-btn{
+        padding:16px;
+    }
+
+    .link-title{
+        font-size:16px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="mobile-card">
+
+    <!-- PROFILE -->
+
+    <div class="profile">
+
+        <img src="banfab.png" class="profile-img" alt="Siva Kumar">
+
+        <div class="name">S.YudhishYeswanth</div>
+
+        <div class="role">EXECUTIVE DIRECTOR</div>
+
+    </div>
+
+    <!-- LINKS -->
+
+    <div class="links">
+
+        <!-- CALL -->
+
+        <a href="https://maps.google.com/?q=No+93,+3rd+Street,+Tatabad,+Coimbatore+-+641012" 
+   target="_blank" 
+   class="link-btn">
+
+    <div class="icon">
+        <i class="fa-solid fa-location-dot"></i>
+    </div>
+
+    <div class="link-content">
+        <div class="link-title">Address</div>
+        <div class="link-sub">
+            No 93, 3rd Street, Tatabad, Coimbatore - 641012
+        </div>
+    </div>
+
+</a>
+
+        <a href="tel:+917339658833" class="link-btn">
+
+            <div class="icon">
+                <i class="fa-solid fa-phone"></i>
+            </div>
+
+            <div class="link-content">
+                <div class="link-title">Call Now</div>
+                <div class="link-sub">+91 73396 58833</div>
+            </div>
+
+        </a>
+
+        <!-- EMAIL -->
+
+        <a href="mailto:info@banfab.com" class="link-btn">
+
+            <div class="icon">
+                <i class="fa-regular fa-envelope"></i>
+            </div>
+
+            <div class="link-content">
+                <div class="link-title">Email</div>
+                <div class="link-sub">info@banfab.com</div>
+            </div>
+
+        </a>
+
+        <!-- WEBSITE -->
+
+        <a href="https://www.banfab.com" target="_blank" class="link-btn">
+
+            <div class="icon">
+                <i class="fa-solid fa-globe"></i>
+            </div>
+
+            <div class="link-content">
+                <div class="link-title">Visit Website</div>
+                <div class="link-sub">www.banfab.com</div>
+            </div>
+
+        </a>
+
+      
+
+    </div>
+
+    <div class="footer">
+        © BANFAB
+    </div>
+
+</div>
+
+</body>
+</html>
